@@ -27,6 +27,10 @@ Langsung saja kita masuk kedalam topik pembahasan.
 
 ![Screenshot_3](https://user-images.githubusercontent.com/75657872/110803738-1438fa00-82b2-11eb-8b99-e1ce5889b644.png)
 
+4. Menghapus Field pada table.
 
+`Command : alter table nama_table drop nama_field;`
 
+![Screenshot_4](https://user-images.githubusercontent.com/75657872/110807568-c1f9d800-82b5-11eb-9607-f4525ba4a166.png)
 
+Sekian Dan Terima Kasih
